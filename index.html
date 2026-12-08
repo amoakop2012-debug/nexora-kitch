@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexora Kitchen - Taste That Hits Different</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#FFF8F0;color:#222}
+header{background:#E63946;color:white;padding:25px 18px;text-align:center}
+header h1{font-size:32px}
+header p{margin-top:6px}
+.hero{background:#FFD166;padding:20px 18px;text-align:center}
+.btn{display:inline-block;background:#25D366;color:white;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:17px;margin-top:12px}
+.menu{padding:20px 14px;max-width:600px;margin:auto}
+.card{background:white;border-radius:16px;overflow:hidden;margin-bottom:18px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:16px;display:flex;justify-content:space-between;align-items:center}
+.card-body h3{font-size:19px}
+.card-body span{font-size:13px;color:#666}
+.price{font-size:22px;font-weight:900;color:#E63946}
+.order{width:100%;background:#111;color:white;border:0;padding:13px;border-radius:12px;font-size:16px;font-weight:bold}
+.info{background:#111;color:white;padding:22px;text-align:center}
+.info a{color:#25D366;text-decoration:none;font-weight:bold}
+footer{padding:14px;text-align:center;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>🍲 NEXORA KITCHEN</h1><p>Hot • Fresh • Delivered Fast in Accra</p></header>
+<div class="hero"><h2>Taste That Hits Different 😋</h2><p>Order in 30 seconds on WhatsApp</p><a class="btn" href="https://wa.me/233591289875?text=Hello%20Nexora%20Kitchen!%20I%20want%20to%20order">Order on WhatsApp Now →</a></div>
+<div class="menu">
+<h2 style="margin-bottom:14px">🔥 Our Menu</h2>
+<div class="card"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800"><div class="card-body"><div><h3>Jollof + Chicken</h3><span>Smoky party jollof + grilled chicken</span></div><div class="price">GH₵60</div></div><button class="order" onclick="order('Jollof + Chicken - GH₵60')">Order Jollof</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800"><div class="card-body"><div><h3>Fried Rice</h3><span>Special fried rice, loaded & tasty</span></div><div class="price">GH₵100</div></div><button class="order" onclick="order('Fried Rice - GH₵100')">Order Fried Rice</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800"><div class="card-body"><div><h3>Fufu + Chicken</h3><span>Soft fufu + rich chicken soup</span></div><div class="price">GH₵50</div></div><button class="order" onclick="order('Fufu + Chicken - GH₵50')">Order Fufu</button></div>
+</div>
+<div class="info"><h3>📞 Call / WhatsApp</h3><p style="margin:10px 0"><a href="https://wa.me/233591289875">059 128 9875</a> • <a href="https://wa.me/233501079700">050 107 9700</a></p><p>Open Daily: 8am - 10pm • Accra, Ghana</p></div>
+<footer>© 2026 Nexora Kitchen. Made with love in Accra.</footer>
+<script>function order(i){window.open("https://wa.me/233591289875?text="+encodeURIComponent("Hello Nexora Kitchen! I want to order: "+i),"_blank")}</script>
+</body>
+</html>
